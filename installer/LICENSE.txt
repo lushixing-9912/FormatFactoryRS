@@ -1,0 +1,60 @@
+﻿格式工厂 · Rust 版 软件许可协议
+
+版本：1.1.0    生效日期：2026 年 12 月 24 日
+
+重要提示：请在安装前仔细阅读本协议。继续安装、点击“我接受协议”或使用本软件，即表示您已理解并同意本协议全部内容。
+
+一、许可授予
+本软件（“格式工厂 · Rust 版”，包括程序文件、界面、文档及随附组件）由 FormatFactory Rust 项目发布。
+在遵守本协议的前提下，您获得一项免费的、非独占的许可，可以：
+1. 在个人或单位电脑上安装和使用本软件；
+2. 为个人使用目的复制本软件安装包；
+3. 修改本软件的源代码（依下述 MIT 许可）。
+
+本软件主体源代码采用 MIT License 授权。MIT 许可全文如下：
+
+MIT License
+
+Copyright (c) 2026 FormatFactory Rust Project
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+二、随附的第三方组件
+本安装包随附或使用以下第三方组件，其版权归各自权利人所有：
+1. FFmpeg / FFprobe（ffmpeg.exe、ffprobe.exe）：来自 gyan.dev 的 FFmpeg 9.1 essentials build，按 GNU General Public License v3（GPLv3）授权。相应源代码可从 https://ffmpeg.org/download.html 与 https://www.gyan.dev/ffmpeg/builds/ 获取；GPLv3 许可全文见安装目录中的“第三方组件许可.txt”。FFmpeg 的许可不改变本软件其他 MIT 许可部分的权利。
+2. Rust 开源依赖库（如 egui / eframe、winit、zip、sevenz-rust2、unrar、tar、flate2、bzip2、xz2 等）：分别按 MIT、Apache-2.0、BSD 等许可授权，许可信息见各组件发行包。
+3. unrar 组件用于解压 RAR 格式文件，遵循 UnRAR 许可：允许免费使用与再分发，但不得使用其源码制作与 RAR 压缩格式兼容的压缩程序。本软件仅用其进行 RAR 解压。
+
+三、使用规范
+1. 您应遵守所在地区法律法规，不得利用本软件从事违法活动，不得处理来源不合法的数据。
+2. 您对使用本软件处理、转换、压缩或解压的文件自行承担全部责任。请自行备份重要文件。
+3. 本软件按“现状”提供，不附带任何明示或默示担保（包括但不限于适销性、特定用途适用性及不侵权担保）。因使用或无法使用本软件造成的任何直接或间接损失，作者不承担责任。
+
+四、数据与隐私
+1. 本软件不联网、不收集、不上传用户文件或个人信息；所有音视频转换、压缩与解压操作均在本机完成。
+2. 配置、日志、预览文件保存在安装目录下的“配置”“日志”“试转预览”文件夹，默认转换输出位于安装目录或用户指定位置的“FFOutput”等文件夹。
+
+五、卸载与数据安全
+1. 卸载程序只删除安装时写入的程序文件与安装器创建的快捷方式。
+2. 在交互式卸载时，卸载程序会询问是否同时删除本程序生成的“配置”“日志”“试转预览”文件夹；只有您明确选择“是”时才删除这三个子文件夹，并且会严格校验安装目录，拒绝在磁盘根目录、系统关键目录或链接/挂载点上执行清理。
+3. 无论何种卸载方式，卸载程序都不会删除“FFOutput”输出文件夹及其中的任何文件，也不会删除安装目录以外的用户文件或旧版“格式工厂”的数据。
+4. 静默卸载（/SILENT 或 /VERYSILENT）默认保留全部用户数据，不做额外删除。
+
+六、协议的接受
+如您不同意本协议的任何条款，请勿安装或使用本软件。点击“我接受协议”并继续安装，即视为您已阅读并接受本协议。

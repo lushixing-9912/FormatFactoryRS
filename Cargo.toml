@@ -1,0 +1,46 @@
+[package]
+name = "formatfactory-rs"
+version = "1.1.0"
+edition = "2021"
+license = "MIT"
+description = "格式工厂 · Rust 重构版（ffmpeg 批量音视频/图片转换与字幕处理）"
+
+[[bin]]
+name = "FormatFactory"
+path = "src/main.rs"
+
+[dependencies]
+eframe = { version = "=0.38.1", default-features = false, features = ["glow", "x11", "default_fonts", "clipboard"] }
+serde = { version = "=1.0.230", features = ["derive"] }
+serde_json = { version = "=1.0.157", features = ["float_roundtrip"] }
+chrono = "=0.4.46"
+image = { version = "=0.25.10", default-features = false, features = ["ico"] }
+rfd = "=0.15.4"
+
+[profile.release]
+opt-level = "s"
+lto = "thin"
+codegen-units = 1
+strip = true
+
+[dependencies.zip]
+version = "=9.10.1"
+
+[dependencies.sevenz-rust2]
+version = "=0.30.0"
+features = ["compress"]
+
+[dependencies.unrar]
+version = "=0.5.8"
+
+[dependencies.tar]
+version = "=0.4.47"
+
+[dependencies.flate2]
+version = "=1.1.11"
+
+[dependencies.bzip2]
+version = "=0.6.1"
+
+[dependencies.xz2]
+version = "=0.1.7"
